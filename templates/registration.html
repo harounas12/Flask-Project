@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  
+</head>
+<body>
+    <fieldset> 
+        <legend>Register Section</legend>
+        <form action="/register" method="POST">
+            <label for="ename">Name:</label><br/>
+            <input type="text" name="ename" placeholder="Enter Exercise name">
+            <br />
+            <label for="weight">Weight:</label><br/>
+            <input type="text" name="weight" placeholder="Enter weight">
+            <br />
+            <label for="reps">Reps:</label><br/>
+            <input type="text" name="reps" placeholder="Enter number of reps">
+            <br />
+            <label for="set">Set:</label><br/>
+            <input type="text" name="set" placeholder="Enter number of set">
+            <br />
+            <input type="submit">
+            
+
+        </form>
+    </fieldset>
+    
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+</head>
+<body>
+    <fieldset> 
+        <legend>Update Section</legend>
+        <form action="/edit/{{entry['id']}}" method="POST">
+            <label for="ename">Name:</label><br/>
+            <input type="text" name="ename" value="{{entry['ename']}}" placeholder="Enter Exercise name">
+            <br />
+            <label for="weight">Weight:</label><br/>
+            <input type="text" name="weight" value="{{entry['weight']}}" placeholder="Enter weight">
+            <br />
+            <label for="reps">Reps:</label><br/>
+            <input type="text" name="reps" value="{{entry['reps']}}" placeholder="Enter number of reps">
+            <br />
+            <label for="set">Set:</label><br/>
+            <input type="text" name="set" value="{{entry['sets']}}" placeholder="Enter number of set">
+            <br />
+            <input type="submit">
+            
+
+        </form>
+    </fieldset>
+    
+    
+</body>
+</html>

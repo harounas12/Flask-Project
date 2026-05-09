@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+   
+</head>
+<body>
+    <div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Weight</th>
+                    <th>Reps</th>
+                    <th>Sets</th>
+                    <th>Date</th>
+                
+                </tr>
+            </thead>
+            <tbody>
+        {%for entry in info|reverse%}
+        <tr>
+            <td>{{entry['ename']}}</td>
+            <td>{{entry['weight']}}</td>
+            <td>{{entry['reps']}}</td>
+            <td>{{entry['sets']}}</td>
+            <td>{{current}}</td>
+            <td>
+                <button><a href="/edit/{{entry['id']}}">Edit</a></button>
+                <button><a href="/delete/{{entry['id']}}" class="delete-btn">Delete</a></button>
+    
+            </td>
+        </tr>
+        <tr>
+            
+
+        </tr>
+                
+            </tbody>
+            {%endfor%}
+        </table>
+        
+    </div>
+    
+</body>
+</html>
